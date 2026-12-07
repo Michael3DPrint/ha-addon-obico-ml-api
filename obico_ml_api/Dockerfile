@@ -2,7 +2,7 @@
 # built from the source at one pinned commit. Bump OBICO_SHA deliberately (see docs/).
 FROM python:3.8-slim
 
-ARG OBICO_SHA=df8190ef7500459599ebf398c3d1f653754792fd
+ARG OBICO_SHA=933a685d5592e6f7b35de5b7e829fb9f356c58a2
 
 RUN apt-get update \
     && apt-get install --no-install-recommends --assume-yes \
